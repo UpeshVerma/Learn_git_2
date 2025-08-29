@@ -1,1 +1,2 @@
 This is first file to learn github.
+To check how to update the file into working directory.
